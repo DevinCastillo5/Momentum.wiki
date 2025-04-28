@@ -1,8 +1,8 @@
 Welcome to the Momentum wiki!
 
 **Table of Contents:**
-*[API Documentation](https://github.com/DevinCastillo5/Momentum/wiki/Architecture)
-*[Architecture]()
+*[API Documentation]()
+*[Architecture](https://github.com/DevinCastillo5/Momentum/wiki/Architecture)
 *[Backend Services]()
 *[Database Schema]()
 *[Metrics]()
