@@ -6,7 +6,7 @@ Welcome to the Momentum wiki!
 *[Backend Services]()
 *[Database Schema]()
 *[Metrics]()
-*[UX Flow]()
+*[UX Flow](https://github.com/DevinCastillo5/Momentum/wiki/UX-Flow/_edit)
 
 # What is Momentum?
 **Project Name:** Momentum
