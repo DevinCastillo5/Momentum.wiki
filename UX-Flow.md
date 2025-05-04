@@ -1,6 +1,7 @@
 ### Purpose:
 The purpose of this section is to describe the user experience within Momentum, outlining how users interact with the app through intuitive navigation, guided workflows, and dynamic screen transitions. The goal is to create a welcoming, structured environment that builds user confidence and ensures consistency with fitness routines.
 
+
 ## Wireframes 
 Display of the layout of the different app screens within Momentum.
 ![wireframe1](https://github.com/user-attachments/assets/d37a770b-f503-4151-9a25-55f2fc842656)
@@ -54,8 +55,22 @@ Display of the layout of the different app screens within Momentum.
 ### Delete Post Component: 
 ![image](https://github.com/user-attachments/assets/22a1d756-ee08-4b41-9b10-615e08475c37)
 
-## App Screen Flow:
-The app screen flow visualizes the navigation between screens in response to user interactions, specifically focusing on guiding users through a fitness routine . The flowchart shows the sequence of user steps as they move through the app, including key transitions, actions, and decision points.
+## App Screen Flow: 
+The app screen flow visualizes the navigation between screens in response to user interactions, specifically focusing on guiding users through a fitness routine. The flowchart shows the sequence of user steps as they move through the app, including key transitions, actions, and decision points. 
+
+### Flowchart Description:
+* Starting Point: User either signs up or logs in to the app.
+* Main Flow: After logging in, users are directed to the onboarding screen (if first-time users), followed by a survey for user experience on the app, goal-setting, and the main dashboard for tracking sustainability.
+* Key Interactions: Users can log actions, track progress, and engage with the community.
+
+
+
+
+
+
+
+
+
 
 
 
