@@ -63,6 +63,8 @@ exports.getUserProgress = functions.https.onRequest(async (req, res) => {
   }
 });
 ```
+
+
 ## Database Security
 Where it's set:
 
