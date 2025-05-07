@@ -4,7 +4,8 @@ The purpose of this document is to outline the technical structure and component
 This document covers the overall system architecture, frontend and backend architectures, key technologies used, and how each component interacts to deliver a seamless user experience.
 
 ## Architectural Diagram: 
-IN PROGRESSSSS
+
+![Screenshot 2025-05-07 012214](https://github.com/user-attachments/assets/3b1590db-d034-4733-a49f-4d606efb9a4b)
 
 
 # Frontend Architecture: 
