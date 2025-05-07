@@ -62,3 +62,20 @@ exports.getUserProgress = functions.https.onRequest(async (req, res) => {
     res.status(500).json({ error: 'Internal server error' });
   }
 });
+## Database Security
+Where it's set:
+
+* Managed through FlutterFlow and Firebase Console.
+
+## Metrics/Analysis:
+* Net Promoter Score: Stored in Firestore Database after the user completes 3 workouts and rates the app.
+
+* Adoption: Tracked via Firebase Authentication signups.
+
+* Daily Active Users (DAU): Measured using Google Analytics for Firebase (connected through Firebase backend).
+
+* Retention: Detected when an existing user loads the homepage; tracked with Firebase Analytics.
+
+* Click Through Rate (CTR): Tracked through Google Analytics custom events during the account creation process.
+
+* Average Workouts Completed: Sent via a custom function as a Google Analytics event, using backend processing.
