@@ -1,7 +1,8 @@
 # Purpose
 The database schema defines how data is structured, stored, and accessed within the Momentum app. Using Google Firestore ensures a flexible, scalable, real-time database that supports smooth syncing between user devices and backend servers. This section details the collections, documents, fields, data types, and relationships between components, ensuring consistency and reliability in the app's functionality.'
 ## Database Diagram:
-IN PROGRESS
+![Screenshot 2025-05-07 013613](https://github.com/user-attachments/assets/236924c6-f77b-4c7f-9434-336af0faaef7)
+
 
 
 ## Collections and Documents
