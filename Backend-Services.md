@@ -62,6 +62,7 @@ exports.getUserProgress = functions.https.onRequest(async (req, res) => {
     res.status(500).json({ error: 'Internal server error' });
   }
 });
+```
 ## Database Security
 Where it's set:
 
